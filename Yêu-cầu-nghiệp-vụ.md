@@ -20,6 +20,8 @@
 
 * Đặt trước sách
 
+* Quản lý mã đặt sách
+
 * Đăng xuất
 
 # Chủ cửa hàng
