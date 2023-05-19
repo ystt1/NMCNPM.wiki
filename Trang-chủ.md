@@ -6,24 +6,29 @@
 
 Gồm các thành phần:
 * Avatar và tên shop:
+
 ![avarta_tenshop](https://github.com/ystt1/NMCNPM/assets/118707435/31d6ab55-16fe-4c7f-a799-7db3a1e16dd3)
 
 
 * Thể loại
+
 ![theloai](https://github.com/ystt1/NMCNPM/assets/118707435/0613880b-3bb8-4583-8974-0589d055cd30)
 
 
 * Thanh tìm kiếm
+
 ![thanhtimkiem](https://github.com/ystt1/NMCNPM/assets/118707435/5a3b5a33-9031-4909-b164-11bc7901c26f)
 
 
 * Cá nhân
+
 ![TaiKhoan](https://github.com/ystt1/NMCNPM/assets/118707435/2f5344ba-ae1c-4464-9b7a-3b2067a0626a)
 
 
 # Content
 
 * Sách random
+
 ![RandBook](https://github.com/ystt1/NMCNPM/assets/118707435/77141f15-f122-4e28-b789-6e0bc176d216)
 
 
